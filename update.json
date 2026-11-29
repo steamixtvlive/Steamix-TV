@@ -1,6 +1,6 @@
 {
-    "versionCode": 2,
-    "versionName": "1.1",
+    "versionCode": 13,
+    "versionName": "1.3",
     "apkUrl": "https://github.com/steamixtvlive/Steamix-TV/releases/latest/download/notflix.apk",
-    "notes": "Güncelleme sistemi güçlendirildi. Kötü niyetli sızmaları karşı güvenlik baya arttırıldı."
+    "notes": "Uygulama sonlandırılmıştır overlay eklendi. Güvenlik ve güncelleme sistemi güçlendirildi."
 }
